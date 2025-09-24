@@ -37,19 +37,55 @@ const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement)
 //     )
 // }
 //або
-const App = () => {
+// const App = () => {
+//     return (
+//         <div>
+//             <h1>Hello world {getName()}</h1>
+//             <p>
+//                 Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+//                 Blanditiis delectus explicabo, at consectetur laborum iusto ad
+//                 velit, suscipit corporis ea vero dicta expedita, a quasi
+//                 provident enim! Quasi, quam eaque.
+//             </p>
+//         </div>
+//     )
+// }
+// function getName() {
+//     let a = 10
+//     return a
+// }
+
+//Задача
+const Header = () => {
+    return <h1>Hello world</h1>
+}
+const Content = () => {
     return (
         <div>
-            <h1>Hello world</h1>
             <p>
                 Lorem ipsum, dolor sit amet consectetur adipisicing elit.
                 Blanditiis delectus explicabo, at consectetur laborum iusto ad
                 velit, suscipit corporis ea vero dicta expedita, a quasi
                 provident enim! Quasi, quam eaque.
             </p>
+            <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit
+                quisquam, itaque inventore aperiam temporibus id, harum libero
+                rem, similique quod natus dolor voluptatem quasi iste. Suscipit
+                quod repellat ipsa eum.
+            </p>
         </div>
     )
 }
+const App = () => {
+    return (
+        <div>
+            <Header />
+            <Content />
+        </div>
+    )
+}
+
 root.render(
     <React.StrictMode>
         <App />
