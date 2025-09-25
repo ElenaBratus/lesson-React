@@ -4,16 +4,15 @@ type HeaderType = {
     bgColor: string
     position?: boolean
 }
-const Header = (props: HeaderType) => {
+const Header = ({ title, num, bgColor, position }: HeaderType) => {
+    const style = {
+        backgroundColor: bgColor,
+        color: position ? 'white' : 'black',
+        padding: '15px',
+    }
     return (
-        <h1
-            style={{
-                backgroundColor: props.bgColor,
-                color: props.position ? 'white' : 'black',
-                padding: '15px',
-            }}
-        >
-            Hello world, {props.title} {props.num}
+        <h1 style={style}>
+            Hello world, {title} {num}
         </h1>
     )
 }
