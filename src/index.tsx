@@ -120,8 +120,8 @@ const App = () => {
     return (
         //2 спосіб (замість <div> прописали <> </>)
         <>
-            <Header title="App.js" num={10} bgColor="blue" position />
-            <Header title="React.js" bgColor="purple" />
+            <Header title="App.js" num={10} />
+            <Header title="React.js" />
             <Content />
         </>
     )
