@@ -1,3 +1,4 @@
+import { title } from 'process'
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 
@@ -56,12 +57,59 @@ const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement)
 // }
 
 //Задача
-const Header = () => {
-    return <h1>Hello world</h1>
+// const Header = () => {
+//     return <h1>Hello world</h1>
+// }
+// const Content = () => {
+//     return (
+//         <div>
+//             <p>
+//                 Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+//                 Blanditiis delectus explicabo, at consectetur laborum iusto ad
+//                 velit, suscipit corporis ea vero dicta expedita, a quasi
+//                 provident enim! Quasi, quam eaque.
+//             </p>
+//             <p>
+//                 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit
+//                 quisquam, itaque inventore aperiam temporibus id, harum libero
+//                 rem, similique quod natus dolor voluptatem quasi iste. Suscipit
+//                 quod repellat ipsa eum.
+//             </p>
+//         </div>
+//     )
+// }
+// const App = () => {
+//     return (
+//         <div>
+//             <Header />
+//             <Content />
+//         </div>
+//     )
+// }
+
+// root.render(
+//     <React.StrictMode>
+//         <App />
+//     </React.StrictMode>
+// )
+
+//24 УРОК
+type HeaderType = {
+    title: string
+    num?: number
 }
+const Header = (props: HeaderType) => {
+    return (
+        <h1>
+            Hello world, {props.title} {props.num}
+        </h1>
+    )
+}
+//Команда щоб позбутися зайвого <div>
 const Content = () => {
     return (
-        <div>
+        //1 спосіб
+        <React.Fragment>
             <p>
                 Lorem ipsum, dolor sit amet consectetur adipisicing elit.
                 Blanditiis delectus explicabo, at consectetur laborum iusto ad
@@ -74,15 +122,17 @@ const Content = () => {
                 rem, similique quod natus dolor voluptatem quasi iste. Suscipit
                 quod repellat ipsa eum.
             </p>
-        </div>
+        </React.Fragment>
     )
 }
 const App = () => {
     return (
-        <div>
-            <Header />
+        //2 спосіб (замість <div> прописали <> </>)
+        <>
+            <Header title="App.js" num={10} />
+            <Header title="React.js" />
             <Content />
-        </div>
+        </>
     )
 }
 
