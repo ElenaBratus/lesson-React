@@ -1,5 +1,5 @@
 import './Header.css'
-import clsx from 'clsx'
+//import clsx from 'clsx'
 type HeaderType = {
     title: string
     num?: number
