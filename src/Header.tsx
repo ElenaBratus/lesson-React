@@ -1,17 +1,31 @@
 import classes from './Header.module.scss'
-//import clsx from 'clsx'
+import clsx from 'clsx'
 type HeaderType = {
     title: string
     num?: number
 }
+// const Header = ({ title, num }: HeaderType) => {
+//     return (
+//         <h1
+//             // className={clsx('title', {
+//             //     red: num === 10,
+//             // })}
+//             // className={`title ${num === 10 ? `red` : ``}`}
+//             className={`${classes.title}`}
+//         >
+//             Hello world, {title} {num}
+//         </h1>
+//     )
+// }
 const Header = ({ title, num }: HeaderType) => {
+    console.log(classes)
     return (
         <h1
-            // className={clsx('title', {
-            //     red: num === 10,
+            // className={clsx(`test ${classes.title}`, {
+            //     [classes.red]: num === 10,
             // })}
-            // className={`title ${num === 10 ? `red` : ``}`}
-            className={classes.title}
+            //або
+            className={'title'}
         >
             Hello world, {title} {num}
         </h1>
