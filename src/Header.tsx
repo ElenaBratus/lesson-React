@@ -1,4 +1,4 @@
-import './Header.css'
+import classes from './Header.module.scss'
 //import clsx from 'clsx'
 type HeaderType = {
     title: string
@@ -10,7 +10,8 @@ const Header = ({ title, num }: HeaderType) => {
             // className={clsx('title', {
             //     red: num === 10,
             // })}
-            className={`title ${num === 10 ? `red` : ``}`}
+            // className={`title ${num === 10 ? `red` : ``}`}
+            className={classes.title}
         >
             Hello world, {title} {num}
         </h1>
