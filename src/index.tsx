@@ -2,6 +2,7 @@ import { title } from 'process'
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import Header from './Header'
+import Content from './Content'
 
 const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement)
 //without jsx
@@ -97,32 +98,34 @@ const root = ReactDOM.createRoot(document.getElementById('root') as HTMLElement)
 //24 УРОК
 
 //Команда щоб позбутися зайвого <div>
-const Content = () => {
-    return (
-        //1 спосіб
-        <React.Fragment>
-            <p>
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                Blanditiis delectus explicabo, at consectetur laborum iusto ad
-                velit, suscipit corporis ea vero dicta expedita, a quasi
-                provident enim! Quasi, quam eaque.
-            </p>
-            <p>
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit
-                quisquam, itaque inventore aperiam temporibus id, harum libero
-                rem, similique quod natus dolor voluptatem quasi iste. Suscipit
-                quod repellat ipsa eum.
-            </p>
-        </React.Fragment>
-    )
-}
+// const Content = () => {
+//     return (
+//         //1 спосіб
+//         <React.Fragment>
+//             <p>
+//                 Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+//                 Blanditiis delectus explicabo, at consectetur laborum iusto ad
+//                 velit, suscipit corporis ea vero dicta expedita, a quasi
+//                 provident enim! Quasi, quam eaque.
+//             </p>
+//             <p>
+//                 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit
+//                 quisquam, itaque inventore aperiam temporibus id, harum libero
+//                 rem, similique quod natus dolor voluptatem quasi iste. Suscipit
+//                 quod repellat ipsa eum.
+//             </p>
+//         </React.Fragment>
+//     )
+// }
 const App = () => {
     return (
         //2 спосіб (замість <div> прописали <> </>)
         <>
             <Header title="App.js" num={10} />
             <Header title="React.js" />
-            <Content />
+            <Content p1="Hello world1" p2="Hello world2" bgColor="red" />
+            <Content p1="Hello world3" p2="Hello world4" bgColor="purple" />
+            <Content p1="Hello world3" p2="Hello world4" bgColor="yellow" />
         </>
     )
 }
